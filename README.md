@@ -5,7 +5,7 @@
 
 [![IDA Pro 9.x Ecosystem](https://img.shields.io/badge/IDA_Pro-9.0--9.5-blueviolet?style=flat-square)](https://github.com/ph4ntom-rev/ph4ntom-ida-bridge)
 [![Platform Release](https://img.shields.io/badge/platform-v0.4.2-blue?style=flat-square)](#-core-platform-pillars)
-[![Execution Policy](https://img.shields.io/badge/dissection-100%25_static_(in--vitro)-00897b?style=flat-square)](#1-sealed-glass-in-vitro-binary--mobile-malware-dissection)
+[![Execution Policy](https://img.shields.io/badge/dissection-100%25_static_%28in--vitro%29-00897b?style=flat-square)](#1-sealed-glass-in-vitro-binary--mobile-malware-dissection)
 [![MalwareBazaar](https://img.shields.io/badge/MalwareBazaar-40%2B_First--Seen_Payloads-d32f2f?style=flat-square)](https://bazaar.abuse.ch/user/49805/)
 [![ThreatFox](https://img.shields.io/badge/ThreatFox-128%2B_Verified_C2_IOCs-f57c00?style=flat-square)](https://threatfox.abuse.ch/user/53753/)
 [![Upstream Impact](https://img.shields.io/badge/neutralized-400%2B_malicious_nodes-2e7d32?style=flat-square)](#-verified-operational-track-record)
@@ -47,7 +47,7 @@ Modern threat operations combine heavily armored, zero-detection (*FUD*) multi-s
 - **Actionable Upstream & CERT Packaging:** Produces standardized, evidence-backed intelligence deliverables (`OASIS STIX 2.1`, multi-stage zero-FP `YARA`, `Suricata` network signatures, `TLP:CLEAR` / `TLP:AMBER` advisories, and registrar/hosting abuse dossiers) ready for immediate upstream neutralization and national `FIRST.org` CERT/CSIRT coordination.
 
 ### 3. Deterministic Epistemic Assurance & Adversarial AI Hardening
-- **Zero-Hallucination Publication Gate:** AI reasoning is never trusted on faith. Every technical statement is bound to an explicit epistemic confidence tier (`[CONFIRMED]`, `[INFERRED]`, `[UNVERIFIED]`) and subjected to automated cryptographic verification against ground-truth binary and disassembly evidence prior to release.
+- **Zero-Hallucination Publication Gate:** AI reasoning is never trusted on faith. Every technical statement is bound to an explicit epistemic confidence tier (*Confirmed*, *Inferred*, or *Unverified*) and subjected to deterministic programmatic and cryptographic verification against ground-truth binary and disassembly evidence prior to release.
 - **Immunity to Binary Prompt Injection:** Built-in defensive screening neutralizes adversarial LLM instructions and invisible Unicode smuggling embedded inside hostile binary strings, package manifests, and document macros — turning evasion attempts into high-confidence threat indicators.
 
 ### 4. Sovereign Data Residency & Air-Gapped Readiness
@@ -75,7 +75,7 @@ Modern threat operations combine heavily armored, zero-detection (*FUD*) multi-s
 | **Corrupted & Anti-Triage Containers** | ❌ Fails to parse or truncates raw binary data | ⚠️ Frequently aborts during package installation | ✅ **Resilient static recovery of malformed & multi-layer packages** |
 | **Multi-Stage Crypters & Obfuscated Native Code** | ❌ Blind to encrypted stages; prone to false refusals | ⚠️ Bypassed by hardware checks, UI gates & sleep timers | ✅ **Deep static reconstruction across outer & inner stages** |
 | **Operational Stealth (*Adversary Tip-Off*)** | ⚠️ Uncontrolled external queries risk exposing interest | ❌ Live outbound C2 traffic alerts threat actors immediately | ✅ **Silent *in-vitro* isolation (`0` instructions run, `0` C2 packets)** |
-| **Factual Reliability & Hallucination Control** | ❌ Fabricates hashes, function names, and MITRE IDs | ➖ Surface behavioral logs without code-level root cause | ✅ **Cryptographically verified claims; hallucinations hard-blocked** |
+| **Factual Reliability & Hallucination Control** | ❌ Fabricates hashes, function names, and MITRE IDs | ➖ Surface behavioral logs without code-level root cause | ✅ **Deterministically & cryptographically verified claims; hallucinations blocked** |
 | **Adversarial Binary Prompt-Injection Defense** | ❌ Susceptible to hidden instructions inside binary strings | ➖ Not applicable | ✅ **Hardened against embedded text & invisible Unicode lures** |
 | **End-to-End CTI & Takedown Readiness** | ❌ Unstructured prose requiring manual analyst rework | ❌ No upstream attribution or collateral-damage filtering | ✅ **Turnkey `STIX 2.1`, `YARA`, `Suricata` & zero-FP takedown packs** |
 | **Air-Gapped / On-Premise Confidentiality** | ❌ Transmits sensitive artifacts to external cloud APIs | ⚠️ Heavy hypervisor footprint or cloud-dependent | ✅ **Full on-premise / air-gapped operation (`0` sample uploads)** |
@@ -101,11 +101,11 @@ Although the **ph4ntom Vitrum** platform is closed-source, its analytical precis
 
 While **ph4ntom Vitrum** remains strictly proprietary, its standalone **IDA Pro 9.0–9.5** automation interface is published openly for the reverse-engineering community:
 
-- **[ph4ntom-ida-bridge](https://github.com/ph4ntom-rev/ph4ntom-ida-bridge)** — Open-source Model Context Protocol (MCP) & automation bridge for IDA Pro 9.x.
+- **[ph4ntom-ida-bridge](https://github.com/ph4ntom-rev/ph4ntom-ida-bridge)** — Open-source Model Context Protocol (MCP) & REST automation interface for IDA Pro 9.x.
 
 ---
 
-## ✉️ Restricted Access & Institutional Inquiries
+## 📩 Restricted Access & Institutional Inquiries
 
 Access to **ph4ntom Vitrum** is provisioned on a strictly vetted, case-by-case basis to national and sectoral **CERT/CSIRT** organizations, financial and critical-infrastructure security teams, and established malware researchers upon verification of identity and institutional mandate.
 
