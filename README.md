@@ -84,6 +84,9 @@ Modern threat operations combine heavily armored, zero-detection (*FUD*) multi-s
 
 ## 📊 Verified Operational Track Record
 
+> [!NOTE]
+> **Operational Velocity Benchmark (`1 Week` · `Uzbekistan Threat Landscape Only`):** Every metric below — `40+` world First-Seen FUD malware payloads, `128+` verified C2 indicators, and `400+` neutralized malicious nodes — was achieved **within a single week of live operations** scoped exclusively to threats targeting **Uzbekistan**, rather than accumulated over years of global feed aggregation.
+
 Although the **ph4ntom Vitrum** platform is closed-source, its analytical precision and real-world cyber threat intelligence impact are independently verifiable through public global repositories maintained by **[abuse.ch](https://abuse.ch/)** and documented upstream disruption campaigns conducted under **`@ph4ntom_rev`**:
 
 - **40+ World First-Seen FUD Malware Payloads Indexed — [MalwareBazaar (`user/49805`)](https://bazaar.abuse.ch/user/49805/):**  
