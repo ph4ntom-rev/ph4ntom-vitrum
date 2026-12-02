@@ -6,9 +6,9 @@
 [![IDA Pro 9.x Ecosystem](https://img.shields.io/badge/IDA_Pro-9.0--9.5-blueviolet?style=flat-square)](https://github.com/ph4ntom-rev/ph4ntom-ida-bridge)
 [![Platform Release](https://img.shields.io/badge/platform-v0.4.2-blue?style=flat-square)](#-core-platform-pillars)
 [![Execution Policy](https://img.shields.io/badge/dissection-100%25_static_%28in--vitro%29-00897b?style=flat-square)](#1-sealed-glass-in-vitro-binary--mobile-malware-dissection)
-[![MalwareBazaar](https://img.shields.io/badge/MalwareBazaar-40%2B_First--Seen_Payloads-d32f2f?style=flat-square)](https://bazaar.abuse.ch/user/49805/)
-[![ThreatFox](https://img.shields.io/badge/ThreatFox-128%2B_Verified_C2_IOCs-f57c00?style=flat-square)](https://threatfox.abuse.ch/user/53753/)
-[![Upstream Impact](https://img.shields.io/badge/neutralized-400%2B_malicious_nodes-2e7d32?style=flat-square)](#-verified-operational-track-record)
+[![MalwareBazaar](https://img.shields.io/badge/MalwareBazaar-First--Seen_Payloads-d32f2f?style=flat-square)](https://bazaar.abuse.ch/user/49805/)
+[![ThreatFox](https://img.shields.io/badge/ThreatFox-Verified_C2_IOCs-f57c00?style=flat-square)](https://threatfox.abuse.ch/user/53753/)
+[![Upstream Impact](https://img.shields.io/badge/Upstream_Impact-Live_Disruption-2e7d32?style=flat-square)](#-verified-operational-track-record)
 [![Access Policy](https://img.shields.io/badge/distribution-closed_%7C_vetted_access_only-critical?style=flat-square)](#-restricted-access--institutional-inquiries)
 
 <p align="left">
@@ -85,17 +85,17 @@ Modern threat operations combine heavily armored, zero-detection (*FUD*) multi-s
 ## 📊 Verified Operational Track Record
 
 > [!NOTE]
-> **Operational Velocity Benchmark (`1 Week` · `Uzbekistan Threat Landscape Only`):** Every metric below — `40+` world First-Seen FUD malware payloads, `128+` verified C2 indicators, and `400+` neutralized malicious nodes — was achieved **within a single week of live operations** scoped exclusively to threats targeting **Uzbekistan**, rather than accumulated over years of global feed aggregation.
+> **Live Public Telemetry:** Because platform operations run continuously across regional and global threat campaigns, static submission counts are intentionally omitted below — refer directly to the linked **[abuse.ch](https://abuse.ch/)** profiles for real-time, independently verifiable counters.
 
 Although the **ph4ntom Vitrum** platform is closed-source, its analytical precision and real-world cyber threat intelligence impact are independently verifiable through public global repositories maintained by **[abuse.ch](https://abuse.ch/)** and documented upstream disruption campaigns conducted under **`@ph4ntom_rev`**:
 
-- **40+ World First-Seen FUD Malware Payloads Indexed — [MalwareBazaar (`user/49805`)](https://bazaar.abuse.ch/user/49805/):**  
+- **World First-Seen FUD Malware Payloads Indexed — [MalwareBazaar (`user/49805`)](https://bazaar.abuse.ch/user/49805/):**  
   Zero-detection multi-stage implants and unpacked inner cores statically recovered prior to public antivirus coverage and validated for global AV/EDR signature deployment.
-- **128+ Verified C2 & Delivery Indicators (`885+` Credits) — [ThreatFox (`user/53753`)](https://threatfox.abuse.ch/user/53753/):**  
-  High-confidence command-and-control endpoints and staging infrastructure statically extracted from encrypted malware configurations with rigorous anti-false-positive validation.
+- **Verified C2 & Delivery Indicators — [ThreatFox (`user/53753`)](https://threatfox.abuse.ch/user/53753/):**  
+  High-confidence command-and-control endpoints and staging infrastructure statically extracted from encrypted malware configurations across Windows, macOS, Linux, and Android threat families with rigorous anti-false-positive validation.
 - **Active Malware Distribution Tracking — [URLhaus (`ph4ntom_rev`)](https://urlhaus.abuse.ch/browse/reporter/ph4ntom_rev/):**  
   Verified live payload-delivery endpoints identified and reported for global browser and network protection.
-- **400+ Malicious Nodes & 20+ Dedicated Adversary Servers Neutralized Upstream:**  
+- **Continuous Upstream Infrastructure Disruption:**  
   Confirmed domain suspensions (`clientHold` / `serverHold`), PaaS takedowns, and physical C2/phishing server terminations executed in coordination with global registrars, hosting providers, and national CERT teams — maintaining a **0% false-positive collateral record**.
 
 ---
