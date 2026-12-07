@@ -3,14 +3,14 @@
 > **Закрытая платформа статического (*in-vitro*) вскрытия ВПО, детерминированной киберразведки (CTI) и нейтрализации вредоносной инфраструктуры**  
 > Промышленная среда строго неисполняемого реверс-инжиниринга и атрибуции киберугроз, превращающая многостадийные FUD-образцы ВПО и живую инфраструктуру злоумышленников в программно и криптографически подтверждённые защитные меры.
 
-[![IDA Pro 9.x](https://img.shields.io/badge/IDA_Pro-9.0--9.5-blueviolet?style=flat-square)](https://github.com/ph4ntom-rev/ph4ntom-ida-bridge)
-[![Релиз платформы](https://img.shields.io/badge/платформа-v1.0.0-blue?style=flat-square)](#-ключевые-контуры-платформы)
-[![Режим анализа](https://img.shields.io/badge/режим-строгая_статика_%28in--vitro%29-00897b?style=flat-square)](#1-статическое-вскрытие-контейнеров-и-бинарей-за-герметичным-стеклом-in-vitro)
-[![Контуры работы](https://img.shields.io/badge/контуры-Autonomous_0--Token_%7C_Hybrid_%7C_AI_Assisted-0277bd?style=flat-square)](#-роль-детерминированного-ядра-и-ии-как-это-работает-и-когда-включается-llm)
-[![MalwareBazaar](https://img.shields.io/badge/MalwareBazaar-First--Seen_образцы-d32f2f?style=flat-square)](https://bazaar.abuse.ch/user/49805/)
-[![ThreatFox](https://img.shields.io/badge/ThreatFox-Верифицированные_C2_IOC-f57c00?style=flat-square)](https://threatfox.abuse.ch/user/53753/)
-[![Нейтрализация](https://img.shields.io/badge/Upstream_Takedown-Активная_нейтрализация-2e7d32?style=flat-square)](#-независимо-подтверждённая-результативность)
-[![Доступ](https://img.shields.io/badge/доступ-закрытый_%7C_только_верифицированным_специалистам-critical?style=flat-square)](#-закрытая-модель-доступа-и-контакты)
+[![Экосистема IDA Pro 9.x](https://img.shields.io/static/v1?label=IDA%20Pro&message=9.0%E2%80%939.5&color=blueviolet&style=flat-square)](https://github.com/ph4ntom-rev/ph4ntom-ida-bridge)
+[![Релиз платформы](https://img.shields.io/static/v1?label=%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0&message=v1.0.0&color=blue&style=flat-square)](#-ключевые-контуры-платформы)
+[![Режим анализа](https://img.shields.io/static/v1?label=%D1%80%D0%B5%D0%B6%D0%B8%D0%BC&message=%D1%81%D1%82%D1%80%D0%BE%D0%B3%D0%B0%D1%8F%20%D1%81%D1%82%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%20%28in-vitro%29&color=00897b&style=flat-square)](#1-статическое-вскрытие-контейнеров-и-бинарей-за-герметичным-стеклом-in-vitro)
+[![Архитектура](https://img.shields.io/static/v1?label=%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0&message=0-Token%20%D1%8F%D0%B4%D1%80%D0%BE%20%2B%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%98%D0%98&color=0277bd&style=flat-square)](#-роль-детерминированного-ядра-и-ии-как-это-работает-и-когда-включается-llm)
+[![MalwareBazaar](https://img.shields.io/static/v1?label=MalwareBazaar&message=First-Seen%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%86%D1%8B&color=d32f2f&style=flat-square)](https://bazaar.abuse.ch/user/49805/)
+[![ThreatFox](https://img.shields.io/static/v1?label=ThreatFox&message=%D0%92%D0%B5%D1%80%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20C2%20IOC&color=f57c00&style=flat-square)](https://threatfox.abuse.ch/user/53753/)
+[![Нейтрализация инфраструктуры](https://img.shields.io/static/v1?label=Upstream%20Takedown&message=%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D0%BD%D0%B5%D0%B9%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&color=2e7d32&style=flat-square)](#-независимо-подтверждённая-результативность)
+[![Политика доступа](https://img.shields.io/static/v1?label=%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF&message=%D0%B7%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B9%20%7C%20%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B2%D0%B5%D1%80%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B0%D0%BC&color=critical&style=flat-square)](#-закрытая-модель-доступа-и-контакты)
 
 <p align="left">
   🇬🇧 <a href="README.md"><strong>English Overview — Primary (README.md)</strong></a> &nbsp;·&nbsp; 🇷🇺 <strong>Русская версия</strong>

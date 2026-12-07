@@ -3,14 +3,14 @@
 > **Closed-Access *In-Vitro* Malware Dissection, Deterministic Threat Intelligence & Upstream Disruption Platform**  
 > An institutional-grade, strictly non-executing binary reverse-engineering and proactive threat intelligence environment engineered to turn opaque multi-stage malware and live adversary infrastructure into verified defensive action.
 
-[![IDA Pro 9.x Ecosystem](https://img.shields.io/badge/IDA_Pro-9.0--9.5-blueviolet?style=flat-square)](https://github.com/ph4ntom-rev/ph4ntom-ida-bridge)
-[![Platform Release](https://img.shields.io/badge/platform-v1.0.0-blue?style=flat-square)](#-core-platform-pillars)
-[![Execution Policy](https://img.shields.io/badge/dissection-strictly_static_%28in--vitro%29-00897b?style=flat-square)](#1-sealed-glass-in-vitro-container--multi-architecture-dissection)
-[![Operating Modes](https://img.shields.io/badge/modes-Autonomous_0--Token_%7C_Hybrid_%7C_AI_Assisted-0277bd?style=flat-square)](#-how-deterministic-analysis--ai-escalation-work-when-ai-turns-on)
-[![MalwareBazaar](https://img.shields.io/badge/MalwareBazaar-First--Seen_Payloads-d32f2f?style=flat-square)](https://bazaar.abuse.ch/user/49805/)
-[![ThreatFox](https://img.shields.io/badge/ThreatFox-Verified_C2_IOCs-f57c00?style=flat-square)](https://threatfox.abuse.ch/user/53753/)
-[![Upstream Impact](https://img.shields.io/badge/Upstream_Impact-Live_Disruption-2e7d32?style=flat-square)](#-verified-operational-track-record)
-[![Access Policy](https://img.shields.io/badge/distribution-closed_%7C_vetted_access_only-critical?style=flat-square)](#-restricted-access--institutional-inquiries)
+[![IDA Pro 9.x Ecosystem](https://img.shields.io/static/v1?label=IDA%20Pro&message=9.0%E2%80%939.5&color=blueviolet&style=flat-square)](https://github.com/ph4ntom-rev/ph4ntom-ida-bridge)
+[![Platform Release](https://img.shields.io/static/v1?label=Platform&message=v1.0.0&color=blue&style=flat-square)](#-core-platform-pillars)
+[![Dissection Policy](https://img.shields.io/static/v1?label=Dissection&message=strict%20static%20%28in-vitro%29&color=00897b&style=flat-square)](#1-sealed-glass-in-vitro-container--multi-architecture-dissection)
+[![Architecture](https://img.shields.io/static/v1?label=Architecture&message=0-Token%20Core%20%2B%20Conditional%20AI&color=0277bd&style=flat-square)](#-how-deterministic-analysis--ai-escalation-work-when-ai-turns-on)
+[![MalwareBazaar](https://img.shields.io/static/v1?label=MalwareBazaar&message=First-Seen%20Payloads&color=d32f2f&style=flat-square)](https://bazaar.abuse.ch/user/49805/)
+[![ThreatFox](https://img.shields.io/static/v1?label=ThreatFox&message=Verified%20C2%20IOCs&color=f57c00&style=flat-square)](https://threatfox.abuse.ch/user/53753/)
+[![Upstream Impact](https://img.shields.io/static/v1?label=Upstream%20Impact&message=Live%20Disruption&color=2e7d32&style=flat-square)](#-verified-operational-track-record)
+[![Distribution Policy](https://img.shields.io/static/v1?label=Distribution&message=closed%20%7C%20vetted%20access%20only&color=critical&style=flat-square)](#-restricted-access--institutional-inquiries)
 
 <p align="left">
   🇬🇧 <strong>English (Primary)</strong> &nbsp;·&nbsp; 🇷🇺 <a href="README.ru.md"><strong>Русская версия (README.ru.md)</strong></a>
