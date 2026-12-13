@@ -4,7 +4,7 @@
 > An institutional-grade, strictly non-executing binary reverse-engineering and proactive threat intelligence environment engineered to turn opaque multi-stage malware and live adversary infrastructure into verified defensive action.
 
 [![IDA Pro 9.x Ecosystem](https://img.shields.io/static/v1?label=IDA%20Pro&message=9.0%E2%80%939.5&color=blueviolet&style=flat-square)](https://github.com/ph4ntom-rev/ph4ntom-ida-bridge)
-[![Platform Release](https://img.shields.io/static/v1?label=Platform&message=v1.0.0&color=blue&style=flat-square)](#-core-platform-pillars)
+[![Platform Release](https://img.shields.io/static/v1?label=Platform&message=v1.0.2&color=blue&style=flat-square)](#-core-platform-pillars)
 [![Dissection Policy](https://img.shields.io/static/v1?label=Dissection&message=strict%20static%20%28in-vitro%29&color=00897b&style=flat-square)](#1-sealed-glass-in-vitro-container--multi-architecture-dissection)
 [![Architecture](https://img.shields.io/static/v1?label=Architecture&message=0-Token%20Core%20%2B%20Conditional%20AI&color=0277bd&style=flat-square)](#-how-deterministic-analysis--ai-escalation-work-when-ai-turns-on)
 [![MalwareBazaar](https://img.shields.io/static/v1?label=MalwareBazaar&message=First-Seen%20Payloads&color=d32f2f&style=flat-square)](https://bazaar.abuse.ch/user/49805/)
@@ -40,11 +40,11 @@ Modern threat operations combine multi-layer encrypted, zero-detection (*FUD*) i
 ### 1. Sealed-Glass (*In-Vitro*) Container & Multi-Architecture Dissection
 - **Zero-Execution Isolation:** Inspects complex submissions (up to **2 GB**) strictly statically — zero host execution, zero live debugger attachment, and zero outbound network contact with adversary infrastructure.
 - **Pure In-Memory Container & Disk-Image Dissection:** Unpacks nested archives, disk images, and installer formats directly in RAM (`ZIP/AES`, `DMG/HFS+/ISO9660`, `MSI`, `Universal Mach-O`, and intentionally tampered or pseudo-encrypted mobile packages) without exposing raw unencrypted payloads on persistent storage.
-- **Multi-Platform Capability-Graph & Stub Micro-Emulation:** Evaluates structural OS capability graphs across `PE/PE32+` (native C/C++ and `.NET`), `ELF` (`x86`, `x86_64`, `ARM`, `ARM64`, `MIPS`, `PowerPC`, `RISC-V`), `Mach-O`, `Android DEX/AXML/JNI`, and `JVM` bytecode — paired with statistical/algebraic cipher stripping, isolated zero-syscall CPU stub micro-emulation (`x86`/`x86_64` `SSE/AVX`, `ARM64` `NEON`), and headless **IDA Pro 9.5** orchestration.
+- **Multi-Platform Capability-Graph & Stub Micro-Emulation:** Evaluates structural OS capability graphs across `PE/PE32+` (native C/C++ and `.NET`, including authenticated configuration recovery), `ELF` (`x86`, `x86_64`, `ARM`, `ARM64`, `MIPS`, `PowerPC`, `RISC-V` with segment integrity verification), `Mach-O`, `Android DEX/AXML/JNI` (enforcing binary `AndroidManifest.xml` capability gating against benign mobile UI frameworks), and `JVM` bytecode — paired with statistical/algebraic cipher stripping, thread-safe isolated zero-syscall CPU stub micro-emulation (`x86`/`x86_64` `SSE/AVX`, `ARM64` `NEON`), and headless **IDA Pro 9.5** orchestration.
 
 ### 2. Proactive Cyber Threat Intelligence (CTI) & Upstream Disruption
 - **Adversary Ecosystem Mapping:** Correlates disparate malware builds, phishing kits, biometric/identity-harvesting traps, forged state/enterprise portals, and traffic-distribution clusters into unified campaign profiles using cryptographic certificate lineages, structural code DNA, and infrastructure fingerprints.
-- **Zero-Collateral Attribution Hygiene:** Enforces strict pre-publication sterility controls that filter out clean stock runtimes and commercial wrapper stubs, prevent cross-family attribution bleed, and separate shared cloud/CDN/PaaS surfaces from dedicated adversary servers before any indicator leaves the platform.
+- **Zero-Collateral Attribution Hygiene:** Enforces strict pre-publication sterility controls that filter out clean desktop/mobile SDK runtimes and commercial wrapper stubs, prevent cross-family and cross-platform attribution bleed, and separate shared cloud/CDN/PaaS surfaces from dedicated adversary servers before any indicator leaves the platform.
 - **Actionable Upstream & CERT Packaging:** Produces standardized, evidence-backed intelligence deliverables (`OASIS STIX 2.1`, multi-stage opcode-anchored `YARA`, `Suricata` network signatures, `TLP:CLEAR` / `TLP:AMBER` advisories, and registrar/hosting abuse dossiers) ready for upstream neutralization and national `FIRST.org` CERT/CSIRT coordination.
 
 ### 3. Deterministic Epistemic Assurance & Adversarial AI Hardening
@@ -65,8 +65,8 @@ Modern threat operations combine multi-layer encrypted, zero-detection (*FUD*) i
 Every submitted artifact first passes through a deterministic static pipeline consuming **`0` LLM tokens**:
 - Pure in-memory container and disk-image extraction (`ZIP/AES`, `DMG/HFS+/ISO9660`, `MSI`, `Universal Mach-O`, tampered mobile archives);
 - Binary header, symbol, certificate, and bytecode parsing (`PE/.NET`, `ELF`, `Mach-O`, `Android DEX/AXML/JNI`, `JVM`);
-- Multi-platform OS capability-graph evaluation and stock-runtime / benign-signer verification;
-- Algorithmic and statistical cipher stripping alongside isolated zero-syscall CPU stub micro-emulation (`x86`/`x86_64` `SSE/AVX`, `ARM64` `NEON`);
+- Multi-platform OS capability-graph evaluation (including binary `AndroidManifest.xml` permission/service gating) and stock desktop/mobile SDK & benign-signer verification;
+- Algorithmic, statistical, and authenticated `.NET` configuration decryption alongside thread-safe isolated zero-syscall CPU stub micro-emulation (`x86`/`x86_64` `SSE/AVX`, `ARM64` `NEON`);
 - Deterministic headless **IDA Pro 9.5** function ranking and telemetry (when configured for native targets).
 
 **AI is never used** to parse binary headers, compute cryptographic digests, unpack standard containers, or guess basic file structure.
@@ -105,7 +105,7 @@ In **`Hybrid Mode`**, an AI reverse-engineering agent (cloud LLM or local on-pre
 
 ## ⚖️ Operational Comparison
 
-| Capability / Risk Factor | Generic AI Chat / Wrapper | Conventional Dynamic Sandbox | **ph4ntom Vitrum (`v1.0.0`)** |
+| Capability / Risk Factor | Generic AI Chat / Wrapper | Conventional Dynamic Sandbox | **ph4ntom Vitrum (`v1.0.2`)** |
 | :--- | :--- | :--- | :--- |
 | **Corrupted Containers & Disk Images** | ❌ Fails to parse or truncates raw binary data | ⚠️ Frequently aborts during package installation | ✅ **In-memory static recovery of `ZIP/AES`, `DMG/HFS+/ISO9660`, `MSI` & tampered packages** |
 | **Multi-Stage Crypters & Obfuscated Native Code** | ❌ Blind to encrypted stages; prone to false refusals | ⚠️ Bypassed by hardware checks, UI gates & sleep timers | ✅ **Deterministic cipher/micro-emulation unpacking + gated IDA Pro 9.5 escalation** |
